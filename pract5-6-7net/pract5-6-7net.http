@@ -1,0 +1,6 @@
+@pract5_6_7net_HostAddress = http://localhost:5167
+
+GET {{pract5_6_7net_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
